@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>Happy 19th Monthsary ❤️</title>
+
+<style>
+
+body{
+    background:#ffe6f0;
+    font-family:Arial,sans-serif;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    max-width:800px;
+    margin:auto;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    margin:20px;
+}
+
+h1{
+    color:#ff4d88;
+}
+
+img{
+    width:250px;
+    border-radius:15px;
+}
+
+.counter{
+    font-size:24px;
+    font-weight:bold;
+    color:#ff4d88;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h1>💕 Happy 19th Monthsary 💕</h1>
+
+<p>
+From November 21, 2024 until today,
+thank you for every memory, every laugh,
+and every moment we've shared together.
+❤️
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>💖 Our Love Counter 💖</h2>
+
+<p class="counter" id="counter"></p>
+
+</div>
+
+<div class="card">
+
+<h2>📸 Our Photo</h2>
+
+<img src="https://via.placeholder.com/250">
+
+</div>
+
+<div class="card">
+
+<h2>💌 A Letter For You</h2>
+
+<p>
+Hubby,
+
+Happy 19th Monthsary sa atin. ❤️
+
+Hindi ko alam kung paano ko sisimulan ito kasi parang kulang ang mga salita para maipaliwanag kung gaano ako kasaya at kapasalamat na ikaw ang kasama ko sa buhay ngayon.
+
+19 months na tayo. Minsan naiisip ko, ang bilis ng panahon. Parang kailan lang nag-uumpisa pa lang tayong kilalanin ang isa't isa, tapos ngayon, magkasama na tayo sa iisang bahay, sabay gumigising, sabay kumakain, sabay humaharap sa mga problema at responsibilidad sa araw-araw.
+
+Hindi man palaging madali ang lahat, sobrang nagpapasalamat ako dahil ikaw ang kasama ko sa bawat araw. Nakita mo ako sa mga araw na masaya ako, sa mga araw na pagod ako, sa mga araw na wala akong gana, at maging sa mga panahong hindi ko alam kung paano ko haharapin ang mga bagay-bagay. Pero nanatili ka. At hindi ko alam kung masasabi ko ba ito nang sapat, pero salamat.
+
+Salamat sa lahat ng maliliit na bagay na ginagawa mo para sa akin. Sa pag-aalala mo kung kumain na ba ako. Sa pagyakap mo kapag alam mong may mabigat akong iniisip. Sa mga simpleng kwentuhan natin bago matulog. Sa mga tawanan natin kahit minsan sobrang corny na ng pinag-uusapan natin. Sa mga simpleng sandaling baka hindi napapansin ng iba pero para sa akin, iyon ang mga alaalang pinakagusto kong balikan.
+
+Alam mo, ang isa sa mga paborito kong bahagi ng pagmamahal natin ay iyong pagiging komportable ko sa'yo. Iyong hindi ko kailangang magpanggap. Iyong kaya kong maging ako—magulo, makulit, emotional, tahimik, o kung ano man ang nararamdaman ko sa araw na iyon—at alam kong tatanggapin mo pa rin ako.
+
+Hindi tayo perpekto. Nagkakatampuhan tayo. May mga hindi tayo napagkakasunduan minsan. May mga araw na pareho tayong pagod at nai-stress. Pero kahit ganoon, pinipili pa rin natin ang isa't isa. At para sa akin, iyon ang isa sa pinakamagandang klase ng pagmamahal—iyong pinipili ka pa rin kahit hindi laging madali.
+
+Sa totoo lang, hindi ko kailangan ng grand gestures o mamahaling bagay para maramdaman kung gaano mo ako kamahal. Sapat na para sa akin iyong presensya mo. Iyong katabi kita habang nanonood tayo. Iyong sabay tayong nagluluto o kumakain. Iyong mga simpleng araw na magkasama lang tayo. Doon ko mas nararamdaman na mahal na mahal kita.
+
+Sa loob ng 19 months, napakarami mo nang naitulong sa paglaki ko bilang tao. Natuto akong maging mas matatag, mas maunawain, at mas mapagmahal. At malaking parte noon ay dahil sa'yo.
+
+Hubby, gusto ko lang malaman mo na sobrang naa-appreciate kita. Hindi lang bilang girlfriend ko, kundi bilang taong kasama ko sa buhay araw-araw. Ikaw ang kakampi ko, pahinga ko, at tahanan ko.
+
+Hindi ko alam kung ano pa ang mga haharapin natin sa mga susunod na buwan at taon, pero ang alam ko, gusto kong maranasan ang lahat ng iyon kasama ka. Gusto kong mas marami pa tayong memories na mabuo, mas marami pang tawanan, mas marami pang late-night talks, at mas marami pang simpleng araw na magkasama lang tayo.
+
+Maraming salamat sa pagmamahal mo. Maraming salamat sa pasensya mo. Maraming salamat dahil hanggang ngayon, pinipili mo pa rin ako.
+
+Happy 19th Monthsary, hubby ko. ❤️
+
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+const startDate = new Date("2024-11-21");
+const today = new Date();
+
+const diffTime = today - startDate;
+
+const daysTogether =
+Math.floor(diffTime/(1000*60*60*24));
+
+document.getElementById("counter").innerHTML =
+daysTogether + " Days Together ❤️";
+
+</script>
+
+</body>
+</html>
